@@ -1,4 +1,4 @@
-# jobby MD Editor
+# jobby Project: An AI automated resume with a Markdown editor
 
 A premium, modern Markdown resume editor that respects ATS (Applicant Tracking System) standards, designed to run locally without heavy external dependencies.
 
@@ -108,7 +108,7 @@ To ensure logs from different environments (production, test, development) are k
 
 ### 1. HTTP Endpoint Segregation (Axiom Datasets)
 Each environment should write to its own separate dataset in Axiom. This is configured via the `AXIOM_DATASET` variable in the environment file:
-* **Production (`docker/.env`):**
+* **Production (`.env.prod`):**
   ```env
   AXIOM_DATASET="your-dataset-name"
   AXIOM_TOKEN="your-axiom-token"
